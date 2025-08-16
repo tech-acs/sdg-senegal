@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2022,A,0,Documented ownership. The right to sell and the right to bequeath are the criteria used to produce the estimate.,Enquete Annuelle Agricole 2021-2022,SP_GNP_WNOWNS,686,None,PT,2025-03-21T00:00:00,2023,8.9
+2023,A,0,Documented ownership. The right to sell and the right to bequeath are the criteria used to produce the estimate.,Enquete Annuelle Agricole 2021-2022,SP_GNP_WNOWNS,686,None,PT,2025-03-21T00:00:00,2023,7.6
+2022,A,0,Documented ownership. The right to sell and the right to bequeath are the criteria used to produce the estimate.,Enquete Annuelle Agricole 2022-2023,SP_LGL_LNDAGSEC,686,None,PT,2025-03-21T00:00:00,2023,7.9
+2023,A,0,Documented ownership. The right to sell and the right to bequeath are the criteria used to produce the estimate.,Enquete Annuelle Agricole 2022-2023,SP_LGL_LNDAGSEC,686,None,PT,2025-03-21T00:00:00,2023,7.5
+2022,A,0,Documented ownership. The right to sell and the right to bequeath are the criteria used to produce the estimate.,Enquete Annuelle Agricole 2022-2023,SP_LGL_LNDAGSEC,686,F,PT,2025-03-21T00:00:00,2023,1.4
+2023,A,0,Documented ownership. The right to sell and the right to bequeath are the criteria used to produce the estimate.,Enquete Annuelle Agricole 2022-2023,SP_LGL_LNDAGSEC,686,F,PT,2025-03-21T00:00:00,2023,1.1
+2022,A,0,Documented ownership. The right to sell and the right to bequeath are the criteria used to produce the estimate.,Enquete Annuelle Agricole 2022-2023,SP_LGL_LNDAGSEC,686,M,PT,2025-03-21T00:00:00,2023,14.3
+2023,A,0,Documented ownership. The right to sell and the right to bequeath are the criteria used to produce the estimate.,Enquete Annuelle Agricole 2022-2023,SP_LGL_LNDAGSEC,686,M,PT,2025-03-21T00:00:00,2023,13.3

@@ -1,0 +1,10 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2014,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,686,KG,2025-03-21T00:00:00,2017,1.79237
+2015,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,686,KG,2025-03-21T00:00:00,2017,3.06871
+2016,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,686,KG,2025-03-21T00:00:00,2017,1.43383
+2017,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,686,KG,2025-03-21T00:00:00,2017,0.69073
+2014,A,0,Agence Nationale de la Statistique et de la Démographie,EN_EWT_RCYV,686,T,2025-03-25T00:00:00,2017,25040.00092
+2015,A,0,Agence Nationale de la Statistique et de la Démographie,EN_EWT_RCYV,686,T,2025-03-25T00:00:00,2017,44055.00031
+2016,A,0,Agence Nationale de la Statistique et de la Démographie,EN_EWT_RCYV,686,T,2025-03-25T00:00:00,2017,21150.99907
+2017,A,0,Agence Nationale de la Statistique et de la Démographie,EN_EWT_RCYV,686,T,2025-03-25T00:00:00,2017,10470.00027
+2015,A,0,Agence Nationale de la Statistique et de la Démographie,EN_MWT_RCYV,686,T,2025-03-21T00:00:00,2015,488583.7097

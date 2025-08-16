@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2008,A,0,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_RSDV,686,PT,2025-03-05T00:00:00,2015,Excluding Business enterprise,0.29374
+2010,A,0,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_RSDV,686,PT,2025-03-05T00:00:00,2015,Excluding Business enterprise,0.4343
+2015,A,0,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_RSDV,686,PT,2025-03-05T00:00:00,2015,Excluding Business enterprise,0.5772

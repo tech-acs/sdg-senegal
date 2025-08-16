@@ -1,0 +1,3 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,CUST_BREAKDOWN,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,CUST_BREAKDOWN_LB,Value
+2025,A,0,Regional Seas / World Environment Situation Room,EN_SCP_ECSYBA,686,None,None,NUMBER,2025-03-27T00:00:00,2025,,1
+2025,A,0,Regional Seas / World Environment Situation Room,EN_SCP_ECSYBA,686,C01,LI_PLDV,NUMBER,2025-03-27T00:00:00,2025,"Planification Spatiale marine (PSM),https://www.mspglobal2030.org/fr/msp-roadmap/la-pem-dans-le-monde/afrique/senegal/",1

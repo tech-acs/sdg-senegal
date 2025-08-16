@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2001,A,0,Source: Poverty line is absolute.,"Poverty and Inequality Platform, World Bank",SI_POV_NAHC,686,PT,2025-08-11T00:00:00,2011,55.2
+2005,A,0,Source: Poverty line is absolute.,"Poverty and Inequality Platform, World Bank",SI_POV_NAHC,686,PT,2025-08-11T00:00:00,2011,48.3
+2011,A,0,Source: Poverty line is absolute.,"Poverty and Inequality Platform, World Bank",SI_POV_NAHC,686,PT,2025-08-11T00:00:00,2011,46.7
